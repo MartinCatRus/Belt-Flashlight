@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Belt Flashlight -->
+  <Apparel_BeltFlashlight.label>照明腰带</Apparel_BeltFlashlight.label>
+  <!-- EN: A belt outfitted with an array of bright, lightweight bulbs that can illuminate the area around the wearer. -->
+  <Apparel_BeltFlashlight.description>一条配有明亮灯泡的轻便腰带，可以照亮穿戴者周围的区域。</Apparel_BeltFlashlight.description>
+  
+</LanguageData>

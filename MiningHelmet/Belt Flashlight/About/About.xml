@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Belt Flashlight</name>
+	<author>MartinCat</author>
+  <packageId>MartinCat.BeltFlashlight</packageId>
+  <supportedVersions>
+    <li>1.5</li>
+	<li>1.6</li>
+  </supportedVersions>
+	<description>
+[EN] The mod adds a belt with a built-in flashlight to the game, which creates a small glow around the pawn.
+Relevant for the game with the Anomaly DLC.
+The mod "MiningCo. MiningHelmet" by Rikiki was taken as a basis.
+	
+	
+	
+[RU] Мод добавляет в игру пояс со встроенным фонариком, который создает небольшое свечение вокруг пешки.
+Актуально для игры с DLC Anomaly.
+За основу взят мод "MiningCo. MiningHelmet" от Rikiki.
+
+Add ChineseSimplified by Ashingtea_
+	</description>
+</ModMetaData>

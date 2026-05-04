@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ApparelLayerDef>
+    <defName>MC_BeltFlashlight</defName>
+    <label>Belt Flashlight slot</label>
+    <drawOrder>301</drawOrder>
+  </ApparelLayerDef>
+
+  <ThingDef ParentName="HatMakeableBase">
+   <defName>Apparel_BeltFlashlight</defName>
+    <label>Belt Flashlight</label>
+    <description>A belt outfitted with an array of bright, lightweight bulbs that can illuminate the area around the wearer.</description>
+    <thingClass>BeltFlashlight.ApparelWithLight</thingClass>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Normal</tickerType>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedBelt</unfinishedThingDef>
+      <recipeUsers>
+        <li>TableMachining</li>
+      </recipeUsers>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Apparel/BeltFlashlight/BeltFlashlight</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <WorkToMake>10000</WorkToMake>
+      <ArmorRating_Blunt>0.03</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+      <Mass>1</Mass>
+	  <Beauty>0</Beauty>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+	
+
+	
+    <costList>
+      <Steel>20</Steel>
+      <Cloth>20</Cloth>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <generateCommonality>0.2</generateCommonality>
+    <apparel>
+      <bodyPartGroups>
+        <li>Waist</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Apparel/BeltFlashlight/BeltFlashlight</wornGraphicPath>
+      <layers>
+        <li>MC_BeltFlashlight</li>
+      </layers>
+      <tags>
+      </tags>
+    </apparel>
+    <tradeTags>
+      <li>BeltFlashlight</li>
+    </tradeTags>
+  </ThingDef>
+  
+</Defs>
